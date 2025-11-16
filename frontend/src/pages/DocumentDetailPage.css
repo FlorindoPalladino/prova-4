@@ -1,0 +1,159 @@
+.document-detail-page {
+  padding: 2rem 1rem;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.page-header h1 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.page-header .author {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.document-metadata h3,
+.document-summary h3,
+.document-entities h3,
+.document-events h3,
+.document-content h3 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.metadata-item {
+  padding: 0.5rem;
+  background-color: var(--background);
+  border-radius: 4px;
+}
+
+.metadata-item strong {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.document-summary p {
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+.entities-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.entity-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--background);
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+}
+
+.entity-type {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.entity-type.person {
+  background-color: #4299e1;
+}
+
+.entity-type.location {
+  background-color: #48bb78;
+}
+
+.entity-type.organization {
+  background-color: #ed8936;
+}
+
+.entity-type.date {
+  background-color: #9f7aea;
+}
+
+.entity-type.event {
+  background-color: #f56565;
+}
+
+.entity-type.artifact {
+  background-color: #38b2ac;
+}
+
+.entity-name {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.event-item {
+  padding: 1rem;
+  background-color: var(--background);
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.event-item h4 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.event-date,
+.event-location {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0.25rem 0;
+}
+
+.event-description {
+  margin-top: 0.75rem;
+  line-height: 1.6;
+}
+
+.content-text {
+  white-space: pre-wrap;
+  line-height: 1.8;
+  color: var(--text-primary);
+  font-family: 'Georgia', serif;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .metadata-grid {
+    grid-template-columns: 1fr;
+  }
+}
